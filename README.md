@@ -3,7 +3,7 @@
 One-page landing for **Versalo** (a fictional Shopify translation app), built for the
 AI Marketing Engineer practical task.
 
-- **Live:** _set after first deploy_
+- **Live:** https://daria-sobko-dev.github.io/versalo-landing/
 - **Stack:** Astro 7 (static output), zero client framework, ~2 KB of inline JS
 - **Hosting:** GitHub Pages via GitHub Actions (`.github/workflows/deploy.yml`)
 
