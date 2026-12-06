@@ -1,0 +1,25 @@
+{
+  "name": "versalo-landing",
+  "version": "1.0.0",
+  "description": "Versalo landing page (Astro, static). Hiring task: AI Marketing Engineer.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "og:image": "node scripts/og-image.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "lighthouse": "^13.7.0",
+    "playwright-core": "^1.65.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
+}
